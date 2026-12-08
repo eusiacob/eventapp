@@ -341,7 +341,8 @@ public class EmailService {
                 "Confidențialitate: " + appBaseUrl + "/privacy\n" +
                 "Termeni și condiții: " + appBaseUrl + "/terms\n" +
                 "Facebook: https://www.facebook.com/m.eventtt\n" +
-                "Instagram: https://www.instagram.com/m.eventtt\n\n" +
+                "Instagram: https://www.instagram.com/m.eventtt\n" +
+                "TikTok: https://www.tiktok.com/@m.eventtt\n\n" +
                 "© 2026 M-Event. Toate drepturile rezervate.";
     }
 
